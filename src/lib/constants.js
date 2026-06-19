@@ -31,24 +31,40 @@ export const projects = [
     desc: 'Luxury travel-planning web app. Create personalised itineraries with curated destinations, premium stays & activities.',
     tech: ['TypeScript', 'React', 'Tailwind CSS'],
     duration: '15 Days',
-    url: 'https://repaiirwallah-web.vercel.app',
+    url: 'https://tripquick-luxury.vercel.app/',
     img: '/projects/tripquick.png'
   },
   {
-    title: 'The Zaphira Organic Farm',
-    desc: 'Shopify-based e-commerce storefront for organically grown vegetables & natural food products. Scalable, secure, user-friendly checkout.',
-    tech: ['Shopify'],
+    title: 'PharmacyPro',
+    desc: 'A modern pharmacy management web app with inventory tracking, prescription handling, and a clean dashboard UI.',
+    tech: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
     duration: '30 Days',
-    url: 'http://thezaphira.com',
-    img: '/projects/zaphira.png'
+    url: 'https://pharmacypro.vercel.app',
+    img: '/projects/pharmacypro.png'
   },
   {
-    title: 'Trip Quick',
-    desc: 'Luxury travel-planning web app. Create personalised itineraries with curated destinations, premium stays & activities.',
+    title: 'Quick Bite',
+    desc: 'A full-stack food ordering system with real-time order tracking, multi-role dashboards for customers, restaurants, delivery partners, and admins.',
+    tech: ['React', 'Node.js', 'Express.js', 'Supabase'],
+    duration: '30 Days',
+    url: 'https://bitebuddy-sable.vercel.app',
+    img: '/projects/Quick Bite.png'
+  },
+  {
+    title: 'Repaiir Wallah',
+    desc: 'Looking for reliable AC repair in Vile Parle East? RePaiRingWallaH offers expert AC service, AC gas refilling, AC installation, and home appliance repair across Mumbai.',
+    tech: ['TypeScript', 'React', 'Tailwind CSS'],
+    duration: '30 Days',
+    url: 'https://repaiirwallah-web.vercel.app',
+    img: '/projects/repaiirwallah.png'
+  },
+  {
+    title: 'TinyLink',
+    desc: 'A beautiful, fully-functional URL shortener built with React, TypeScript, and Lovable Cloud (Supabase backend). Create short, memorable links with optional custom codes, track clicks, and manage your URLs with ease.',
     tech: ['TypeScript', 'React', 'Tailwind CSS'],
     duration: '15 Days',
-    url: 'https://tripquick-luxury.vercel.app',
-    img: '/projects/tripquick.png'
+    url: 'https://tinylink-url-production.up.railway.app/',
+    img: '/projects/tiny link.png'
   }
 ]
 

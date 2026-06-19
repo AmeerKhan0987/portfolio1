@@ -20,7 +20,6 @@ export default function App() {
     <div
       onClick={addRipple}
       className="relative"
-      style={{ cursor: 'none' }}
     >
       {/* Cursor trail */}
       {[...Array(8)].map((_, i) => (
